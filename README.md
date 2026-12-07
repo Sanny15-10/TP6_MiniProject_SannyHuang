@@ -1,3 +1,7 @@
 # TP6 Mini Project
-Nama: Sanny Huang
-Deskripsi: Aplikasi konsol Kotlin sederhana untuk latihan Git.
+
+## Deskripsi Masalah
+Aplikasi konsol Kotlin sederhana untuk berlatih menggunakan Git, mulai dari membuat repository, commit bertahap, hingga menulis pesan commit yang jelas.
+
+## Nama Siswa
+Sanny Huang
