@@ -23,6 +23,7 @@ fun main() {
         println("3. Cari tugas")
         println("4. Ubah status")
         println("5. Simpan data")
+        println("6. Hapus tugas")
         println("0. Keluar")
         print("Pilihan: ")
         pilihan = readln().toIntOrNull() ?: -1
@@ -54,6 +55,13 @@ fun main() {
             5 -> {
                 Penyimpanan.simpan(file, daftar)
                 println("Data disimpan")
+            }
+            6 -> {
+                print("ID tugas yang dihapus: ")
+                println(
+                    if (service.hapus(readln()))
+                        "Tugas dihapus" else "Tugas tidak ditemukan"
+                )
             }
             0 -> {
                 Penyimpanan.simpan(file, daftar)
